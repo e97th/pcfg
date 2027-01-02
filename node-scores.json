@@ -1,0 +1,956 @@
+{
+    "updated":  "2027-01-03T03:21:06+08:00",
+    "basis":  "本机 mihomo 实测：手机=200KB小包×3，电脑=1.2MB大包×2，另3轮RTT；港日新=一轮中等（延迟3/小包2/大包1）、其余=快扫（延迟3/小包2）、备用组亚洲补充=一轮中等双场景（手机/电脑同款公式），综合分=成功率40+大包吞吐18+小包吞吐10+首字节10+延迟8+抖动7+稳定性7。测速站4xx不算节点失败。",
+    "order":  [
+                  "USA 23",
+                  "USA 6",
+                  "USA 13",
+                  "USA 7",
+                  "EST 2",
+                  "USA 5",
+                  "GBR 3",
+                  "FRA 3",
+                  "PRT",
+                  "USA 21",
+                  "GBR",
+                  "USA 14",
+                  "CHE",
+                  "USA",
+                  "NLD 3",
+                  "NLD 2",
+                  "USA 17",
+                  "USA 12",
+                  "EST",
+                  "EST 3"
+              ],
+    "detail":  {
+                   "USA 23":  {
+                                  "proto":  "hysteria",
+                                  "ok":  "3/3",
+                                  "mbps":  1.86,
+                                  "ttfbMs":  722,
+                                  "jitterMs":  452,
+                                  "score":  77.8,
+                                  "note":  "稳、够快，首选档"
+                              },
+                   "USA 6":  {
+                                 "proto":  "hysteria",
+                                 "ok":  "3/3",
+                                 "mbps":  1.76,
+                                 "ttfbMs":  790,
+                                 "jitterMs":  539,
+                                 "score":  76.4,
+                                 "note":  "稳、够快，首选档"
+                             },
+                   "USA 13":  {
+                                  "proto":  "vless",
+                                  "ok":  "3/3",
+                                  "mbps":  1.07,
+                                  "ttfbMs":  811,
+                                  "jitterMs":  5,
+                                  "score":  76,
+                                  "note":  "稳、够快，首选档"
+                              },
+                   "USA 7":  {
+                                 "proto":  "hysteria",
+                                 "ok":  "3/3",
+                                 "mbps":  1.58,
+                                 "ttfbMs":  897,
+                                 "jitterMs":  417,
+                                 "score":  75.5,
+                                 "note":  "稳、够快，首选档"
+                             },
+                   "EST 2":  {
+                                 "proto":  "vless",
+                                 "ok":  "3/3",
+                                 "mbps":  1.03,
+                                 "ttfbMs":  896,
+                                 "jitterMs":  168,
+                                 "score":  73.4,
+                                 "note":  "稳、够快，首选档"
+                             },
+                   "USA 5":  {
+                                 "proto":  "vless",
+                                 "ok":  "3/3",
+                                 "mbps":  0.9,
+                                 "ttfbMs":  1304,
+                                 "jitterMs":  92,
+                                 "score":  71.7,
+                                 "note":  "稳、够快，首选档"
+                             },
+                   "GBR 3":  {
+                                 "proto":  "vless",
+                                 "ok":  "3/3",
+                                 "mbps":  0.88,
+                                 "ttfbMs":  1298,
+                                 "jitterMs":  148,
+                                 "score":  70.9,
+                                 "note":  "稳、够快，首选档"
+                             },
+                   "FRA 3":  {
+                                 "proto":  "vmess",
+                                 "ok":  "3/3",
+                                 "mbps":  0.88,
+                                 "ttfbMs":  1079,
+                                 "jitterMs":  227,
+                                 "score":  70.8,
+                                 "note":  "稳、够快，首选档"
+                             },
+                   "PRT":  {
+                               "proto":  "vless",
+                               "ok":  "3/3",
+                               "mbps":  0.76,
+                               "ttfbMs":  1144,
+                               "jitterMs":  97,
+                               "score":  70.8,
+                               "note":  "能用，偶有失败"
+                           },
+                   "USA 21":  {
+                                  "proto":  "hysteria",
+                                  "ok":  "3/3",
+                                  "mbps":  1.15,
+                                  "ttfbMs":  1227,
+                                  "jitterMs":  755,
+                                  "score":  69.5,
+                                  "note":  "稳、够快，首选档"
+                              },
+                   "GBR":  {
+                               "proto":  "vless",
+                               "ok":  "3/3",
+                               "mbps":  0.72,
+                               "ttfbMs":  1601,
+                               "jitterMs":  104,
+                               "score":  69.1,
+                               "note":  "能用，偶有失败"
+                           },
+                   "USA 14":  {
+                                  "proto":  "vless",
+                                  "ok":  "3/3",
+                                  "mbps":  0.55,
+                                  "ttfbMs":  1362,
+                                  "jitterMs":  63,
+                                  "score":  68.4,
+                                  "note":  "能用，偶有失败"
+                              },
+                   "CHE":  {
+                               "proto":  "vless",
+                               "ok":  "3/3",
+                               "mbps":  0.59,
+                               "ttfbMs":  1622,
+                               "jitterMs":  102,
+                               "score":  67.8,
+                               "note":  "能用，偶有失败"
+                           },
+                   "USA":  {
+                               "proto":  "vmess",
+                               "ok":  "3/3",
+                               "mbps":  0.34,
+                               "ttfbMs":  900,
+                               "jitterMs":  66,
+                               "score":  67.3,
+                               "note":  "能用，偶有失败"
+                           },
+                   "NLD 3":  {
+                                 "proto":  "vless",
+                                 "ok":  "3/3",
+                                 "mbps":  0.69,
+                                 "ttfbMs":  1475,
+                                 "jitterMs":  614,
+                                 "score":  65.2,
+                                 "note":  "能用，偶有失败"
+                             },
+                   "NLD 2":  {
+                                 "proto":  "vless",
+                                 "ok":  "3/3",
+                                 "mbps":  0.6,
+                                 "ttfbMs":  1648,
+                                 "jitterMs":  424,
+                                 "score":  65,
+                                 "note":  "能用，偶有失败"
+                             },
+                   "USA 17":  {
+                                  "proto":  "ss",
+                                  "ok":  "3/3",
+                                  "mbps":  0.75,
+                                  "ttfbMs":  1240,
+                                  "jitterMs":  4705,
+                                  "score":  63.6,
+                                  "note":  "能用，偶有失败"
+                              },
+                   "USA 12":  {
+                                  "proto":  "vmess",
+                                  "ok":  "3/3",
+                                  "mbps":  0.73,
+                                  "ttfbMs":  1376,
+                                  "jitterMs":  4822,
+                                  "score":  63,
+                                  "note":  "能用，偶有失败"
+                              },
+                   "EST":  {
+                               "proto":  "hysteria2",
+                               "ok":  "0/3",
+                               "mbps":  0,
+                               "ttfbMs":  -1,
+                               "jitterMs":  -1,
+                               "score":  0,
+                               "note":  "全超时（不可用）"
+                           },
+                   "EST 3":  {
+                                 "proto":  "vless",
+                                 "ok":  "0/3",
+                                 "mbps":  0,
+                                 "ttfbMs":  -1,
+                                 "jitterMs":  -1,
+                                 "score":  0,
+                                 "note":  "全超时（不可用）"
+                             }
+               },
+    "orderPC":  [
+                    "USA 23",
+                    "USA 6",
+                    "EST 2",
+                    "USA 13",
+                    "USA 7",
+                    "USA 5",
+                    "GBR 3",
+                    "GBR",
+                    "PRT",
+                    "NLD 3",
+                    "USA 21",
+                    "USA 17",
+                    "USA 12",
+                    "NLD 2",
+                    "CHE",
+                    "FRA 3",
+                    "USA 14",
+                    "USA",
+                    "EST 3",
+                    "EST"
+                ],
+    "detailPC":  {
+                     "USA 23":  {
+                                    "proto":  "hysteria",
+                                    "ok":  "2/2",
+                                    "mbps":  7.72,
+                                    "delayMs":  498,
+                                    "jitterMs":  452,
+                                    "score":  115.1,
+                                    "note":  "稳、够快，首选档"
+                                },
+                     "USA 6":  {
+                                   "proto":  "hysteria",
+                                   "ok":  "2/2",
+                                   "mbps":  5.9,
+                                   "delayMs":  532,
+                                   "jitterMs":  539,
+                                   "score":  107.9,
+                                   "note":  "稳、够快，首选档"
+                               },
+                     "EST 2":  {
+                                   "proto":  "vless",
+                                   "ok":  "2/2",
+                                   "mbps":  4.92,
+                                   "delayMs":  549,
+                                   "jitterMs":  168,
+                                   "score":  104.9,
+                                   "note":  "稳、够快，首选档"
+                               },
+                     "USA 13":  {
+                                    "proto":  "vless",
+                                    "ok":  "2/2",
+                                    "mbps":  4.59,
+                                    "delayMs":  565,
+                                    "jitterMs":  5,
+                                    "score":  104.1,
+                                    "note":  "稳、够快，首选档"
+                                },
+                     "USA 7":  {
+                                   "proto":  "hysteria",
+                                   "ok":  "2/2",
+                                   "mbps":  4.96,
+                                   "delayMs":  884,
+                                   "jitterMs":  417,
+                                   "score":  102.9,
+                                   "note":  "稳、够快，首选档"
+                               },
+                     "USA 5":  {
+                                   "proto":  "vless",
+                                   "ok":  "2/2",
+                                   "mbps":  4.24,
+                                   "delayMs":  955,
+                                   "jitterMs":  92,
+                                   "score":  100.5,
+                                   "note":  "稳、够快，首选档"
+                               },
+                     "GBR 3":  {
+                                   "proto":  "vless",
+                                   "ok":  "2/2",
+                                   "mbps":  3.8,
+                                   "delayMs":  681,
+                                   "jitterMs":  148,
+                                   "score":  98.5,
+                                   "note":  "稳、够快，首选档"
+                               },
+                     "GBR":  {
+                                 "proto":  "vless",
+                                 "ok":  "2/2",
+                                 "mbps":  3.56,
+                                 "delayMs":  619,
+                                 "jitterMs":  104,
+                                 "score":  97.5,
+                                 "note":  "稳、够快，首选档"
+                             },
+                     "PRT":  {
+                                 "proto":  "vless",
+                                 "ok":  "2/2",
+                                 "mbps":  3.59,
+                                 "delayMs":  777,
+                                 "jitterMs":  97,
+                                 "score":  97.2,
+                                 "note":  "稳、够快，首选档"
+                             },
+                     "NLD 3":  {
+                                   "proto":  "vless",
+                                   "ok":  "2/2",
+                                   "mbps":  3.29,
+                                   "delayMs":  846,
+                                   "jitterMs":  614,
+                                   "score":  92.9,
+                                   "note":  "稳、够快，首选档"
+                               },
+                     "USA 21":  {
+                                    "proto":  "hysteria",
+                                    "ok":  "2/2",
+                                    "mbps":  3.14,
+                                    "delayMs":  506,
+                                    "jitterMs":  755,
+                                    "score":  92.6,
+                                    "note":  "稳、够快，首选档"
+                                },
+                     "USA 17":  {
+                                    "proto":  "ss",
+                                    "ok":  "2/2",
+                                    "mbps":  4.24,
+                                    "delayMs":  4716,
+                                    "jitterMs":  4705,
+                                    "score":  92.2,
+                                    "note":  "稳、够快，首选档"
+                                },
+                     "USA 12":  {
+                                    "proto":  "vmess",
+                                    "ok":  "2/2",
+                                    "mbps":  3.71,
+                                    "delayMs":  1320,
+                                    "jitterMs":  4822,
+                                    "score":  92,
+                                    "note":  "稳、够快，首选档"
+                                },
+                     "NLD 2":  {
+                                   "proto":  "vless",
+                                   "ok":  "2/2",
+                                   "mbps":  3.38,
+                                   "delayMs":  1804,
+                                   "jitterMs":  424,
+                                   "score":  92,
+                                   "note":  "稳、够快，首选档"
+                               },
+                     "CHE":  {
+                                 "proto":  "vless",
+                                 "ok":  "2/2",
+                                 "mbps":  2.38,
+                                 "delayMs":  1032,
+                                 "jitterMs":  102,
+                                 "score":  87.6,
+                                 "note":  "能用，偶有失败"
+                             },
+                     "FRA 3":  {
+                                   "proto":  "vmess",
+                                   "ok":  "2/2",
+                                   "mbps":  2.08,
+                                   "delayMs":  841,
+                                   "jitterMs":  227,
+                                   "score":  84.8,
+                                   "note":  "能用，偶有失败"
+                               },
+                     "USA 14":  {
+                                    "proto":  "vless",
+                                    "ok":  "2/2",
+                                    "mbps":  1.23,
+                                    "delayMs":  1045,
+                                    "jitterMs":  63,
+                                    "score":  75.8,
+                                    "note":  "能用，偶有失败"
+                                },
+                     "USA":  {
+                                 "proto":  "vmess",
+                                 "ok":  "2/2",
+                                 "mbps":  0.58,
+                                 "delayMs":  523,
+                                 "jitterMs":  66,
+                                 "score":  67.4,
+                                 "note":  "能用，偶有失败"
+                             },
+                     "EST 3":  {
+                                   "proto":  "vless",
+                                   "ok":  "0/2",
+                                   "mbps":  0,
+                                   "delayMs":  -1,
+                                   "jitterMs":  -1,
+                                   "score":  0,
+                                   "note":  "全超时（不可用）"
+                               },
+                     "EST":  {
+                                 "proto":  "hysteria2",
+                                 "ok":  "0/2",
+                                 "mbps":  0,
+                                 "delayMs":  -1,
+                                 "jitterMs":  -1,
+                                 "score":  0,
+                                 "note":  "全超时（不可用）"
+                             }
+                 },
+    "orderAll":  [
+                     "USA 23",
+                     "USA 6",
+                     "USA 13",
+                     "USA 7",
+                     "USA 5",
+                     "USA 21",
+                     "USA 17",
+                     "USA 12",
+                     "USA 14",
+                     "USA",
+                     "EST",
+                     "EST 3",
+                     "EST 2",
+                     "GBR 3",
+                     "GBR",
+                     "CHE",
+                     "PRT",
+                     "FRA 3",
+                     "NLD 3",
+                     "NLD 2"
+                 ],
+    "detailAll":  {
+                      "USA 23":  {
+                                     "country":  "US",
+                                     "proto":  "hysteria",
+                                     "ok":  "0/0",
+                                     "smallMbps":  0,
+                                     "bigMbps":  0,
+                                     "ttfbMs":  -1,
+                                     "delayMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "passes":  1,
+                                     "note":  "测速站全被拒（未测出，按历史排）"
+                                 },
+                      "USA 6":  {
+                                    "country":  "US",
+                                    "proto":  "hysteria",
+                                    "ok":  "0/0",
+                                    "smallMbps":  0,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  -1,
+                                    "delayMs":  -1,
+                                    "jitterMs":  -1,
+                                    "score":  0,
+                                    "passes":  1,
+                                    "note":  "测速站全被拒（未测出，按历史排）"
+                                },
+                      "USA 13":  {
+                                     "country":  "US",
+                                     "proto":  "vless",
+                                     "ok":  "0/0",
+                                     "smallMbps":  0,
+                                     "bigMbps":  0,
+                                     "ttfbMs":  -1,
+                                     "delayMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "passes":  1,
+                                     "note":  "测速站全被拒（未测出，按历史排）"
+                                 },
+                      "USA 7":  {
+                                    "country":  "US",
+                                    "proto":  "hysteria",
+                                    "ok":  "0/0",
+                                    "smallMbps":  0,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  -1,
+                                    "delayMs":  -1,
+                                    "jitterMs":  -1,
+                                    "score":  0,
+                                    "passes":  1,
+                                    "note":  "测速站全被拒（未测出，按历史排）"
+                                },
+                      "USA 5":  {
+                                    "country":  "US",
+                                    "proto":  "vless",
+                                    "ok":  "0/0",
+                                    "smallMbps":  0,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  -1,
+                                    "delayMs":  -1,
+                                    "jitterMs":  -1,
+                                    "score":  8.1,
+                                    "passes":  1,
+                                    "note":  "测速站全被拒（未测出，按历史排）"
+                                },
+                      "USA 21":  {
+                                     "country":  "US",
+                                     "proto":  "hysteria",
+                                     "ok":  "0/0",
+                                     "smallMbps":  0,
+                                     "bigMbps":  0,
+                                     "ttfbMs":  -1,
+                                     "delayMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "passes":  1,
+                                     "note":  "测速站全被拒（未测出，按历史排）"
+                                 },
+                      "USA 17":  {
+                                     "country":  "US",
+                                     "proto":  "ss",
+                                     "ok":  "0/0",
+                                     "smallMbps":  0,
+                                     "bigMbps":  0,
+                                     "ttfbMs":  -1,
+                                     "delayMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "passes":  1,
+                                     "note":  "测速站全被拒（未测出，按历史排）"
+                                 },
+                      "USA 12":  {
+                                     "country":  "US",
+                                     "proto":  "vmess",
+                                     "ok":  "0/0",
+                                     "smallMbps":  0,
+                                     "bigMbps":  0,
+                                     "ttfbMs":  -1,
+                                     "delayMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  8.1,
+                                     "passes":  1,
+                                     "note":  "测速站全被拒（未测出，按历史排）"
+                                 },
+                      "USA 14":  {
+                                     "country":  "US",
+                                     "proto":  "vless",
+                                     "ok":  "0/0",
+                                     "smallMbps":  0,
+                                     "bigMbps":  0,
+                                     "ttfbMs":  -1,
+                                     "delayMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "passes":  1,
+                                     "note":  "测速站全被拒（未测出，按历史排）"
+                                 },
+                      "USA":  {
+                                  "country":  "US",
+                                  "proto":  "vmess",
+                                  "ok":  "0/0",
+                                  "smallMbps":  0,
+                                  "bigMbps":  0,
+                                  "ttfbMs":  -1,
+                                  "delayMs":  -1,
+                                  "jitterMs":  -1,
+                                  "score":  8.1,
+                                  "passes":  1,
+                                  "note":  "测速站全被拒（未测出，按历史排）"
+                              },
+                      "EST":  {
+                                  "country":  "EE",
+                                  "proto":  "hysteria2",
+                                  "ok":  "2/2",
+                                  "smallMbps":  2.24,
+                                  "bigMbps":  0,
+                                  "ttfbMs":  472,
+                                  "delayMs":  4953,
+                                  "jitterMs":  4479,
+                                  "score":  63.5,
+                                  "passes":  1,
+                                  "note":  "能用，偶有失败"
+                              },
+                      "EST 3":  {
+                                    "country":  "EE",
+                                    "proto":  "vless",
+                                    "ok":  "2/2",
+                                    "smallMbps":  0.67,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  1275,
+                                    "delayMs":  591,
+                                    "jitterMs":  37,
+                                    "score":  62.2,
+                                    "passes":  1,
+                                    "note":  "能用，偶有失败"
+                                },
+                      "EST 2":  {
+                                    "country":  "EE",
+                                    "proto":  "vless",
+                                    "ok":  "2/2",
+                                    "smallMbps":  0.19,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  1104,
+                                    "delayMs":  800,
+                                    "jitterMs":  196,
+                                    "score":  55.8,
+                                    "passes":  1,
+                                    "note":  "能用，偶有失败"
+                                },
+                      "GBR 3":  {
+                                    "country":  "GB",
+                                    "proto":  "vless",
+                                    "ok":  "2/2",
+                                    "smallMbps":  0.84,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  1302,
+                                    "delayMs":  700,
+                                    "jitterMs":  120,
+                                    "score":  62.4,
+                                    "passes":  1,
+                                    "note":  "能用，偶有失败"
+                                },
+                      "GBR":  {
+                                  "country":  "GB",
+                                  "proto":  "vless",
+                                  "ok":  "2/2",
+                                  "smallMbps":  0.81,
+                                  "bigMbps":  0,
+                                  "ttfbMs":  1424,
+                                  "delayMs":  800,
+                                  "jitterMs":  169,
+                                  "score":  61.2,
+                                  "passes":  1,
+                                  "note":  "能用，偶有失败"
+                              },
+                      "CHE":  {
+                                  "country":  "CH",
+                                  "proto":  "vless",
+                                  "ok":  "2/2",
+                                  "smallMbps":  0.57,
+                                  "bigMbps":  0,
+                                  "ttfbMs":  1670,
+                                  "delayMs":  1141,
+                                  "jitterMs":  248,
+                                  "score":  57,
+                                  "passes":  1,
+                                  "note":  "能用，偶有失败"
+                              },
+                      "PRT":  {
+                                  "country":  "PT",
+                                  "proto":  "vless",
+                                  "ok":  "2/2",
+                                  "smallMbps":  0.74,
+                                  "bigMbps":  0,
+                                  "ttfbMs":  1382,
+                                  "delayMs":  942,
+                                  "jitterMs":  1006,
+                                  "score":  56.4,
+                                  "passes":  1,
+                                  "note":  "能用，偶有失败"
+                              },
+                      "FRA 3":  {
+                                    "country":  "FR",
+                                    "proto":  "vmess",
+                                    "ok":  "2/2",
+                                    "smallMbps":  0.67,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  2091,
+                                    "delayMs":  1516,
+                                    "jitterMs":  493,
+                                    "score":  55,
+                                    "passes":  1,
+                                    "note":  "能用，偶有失败"
+                                },
+                      "NLD 3":  {
+                                    "country":  "NL",
+                                    "proto":  "vless",
+                                    "ok":  "2/2",
+                                    "smallMbps":  0.56,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  1987,
+                                    "delayMs":  943,
+                                    "jitterMs":  2608,
+                                    "score":  52.2,
+                                    "passes":  1,
+                                    "note":  "能用，偶有失败"
+                                },
+                      "NLD 2":  {
+                                    "country":  "NL",
+                                    "proto":  "vless",
+                                    "ok":  "2/2",
+                                    "smallMbps":  0.6,
+                                    "bigMbps":  0,
+                                    "ttfbMs":  1830,
+                                    "delayMs":  1542,
+                                    "jitterMs":  1547,
+                                    "score":  52,
+                                    "passes":  1,
+                                    "note":  "能用，偶有失败"
+                                }
+                  },
+    "orderBak":  [
+                     "JPN S8",
+                     "JPN S10",
+                     "JPN S2",
+                     "JPN S1",
+                     "JPN S3",
+                     "JPN S4",
+                     "JPN S5",
+                     "JPN S6",
+                     "JPN S7",
+                     "JPN S9"
+                 ],
+    "detailBak":  {
+                      "JPN S8":  {
+                                     "country":  "JP",
+                                     "ok":  "2/2",
+                                     "mbps":  1.12,
+                                     "ttfbMs":  1024,
+                                     "jitterMs":  144,
+                                     "score":  73.9,
+                                     "note":  "稳、够快，首选档"
+                                 },
+                      "JPN S10":  {
+                                      "country":  "JP",
+                                      "ok":  "2/2",
+                                      "mbps":  1.12,
+                                      "ttfbMs":  1008,
+                                      "jitterMs":  286,
+                                      "score":  72.6,
+                                      "note":  "稳、够快，首选档"
+                                  },
+                      "JPN S6":  {
+                                     "country":  "JP",
+                                     "ok":  "0/2",
+                                     "mbps":  0,
+                                     "ttfbMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "note":  "延迟好看但传不动，勿选"
+                                 },
+                      "JPN S5":  {
+                                     "country":  "JP",
+                                     "ok":  "0/2",
+                                     "mbps":  0,
+                                     "ttfbMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "note":  "延迟好看但传不动，勿选"
+                                 },
+                      "JPN S9":  {
+                                     "country":  "JP",
+                                     "ok":  "0/2",
+                                     "mbps":  0,
+                                     "ttfbMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "note":  "延迟好看但传不动，勿选"
+                                 },
+                      "JPN S7":  {
+                                     "country":  "JP",
+                                     "ok":  "0/2",
+                                     "mbps":  0,
+                                     "ttfbMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "note":  "延迟好看但传不动，勿选"
+                                 },
+                      "JPN S1":  {
+                                     "country":  "JP",
+                                     "ok":  "0/2",
+                                     "mbps":  0,
+                                     "ttfbMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "note":  "延迟好看但传不动，勿选"
+                                 },
+                      "JPN S2":  {
+                                     "country":  "JP",
+                                     "ok":  "0/2",
+                                     "mbps":  0,
+                                     "ttfbMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "note":  "延迟好看但传不动，勿选"
+                                 },
+                      "JPN S4":  {
+                                     "country":  "JP",
+                                     "ok":  "0/2",
+                                     "mbps":  0,
+                                     "ttfbMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "note":  "延迟好看但传不动，勿选"
+                                 },
+                      "JPN S3":  {
+                                     "country":  "JP",
+                                     "ok":  "0/2",
+                                     "mbps":  0,
+                                     "ttfbMs":  -1,
+                                     "jitterMs":  -1,
+                                     "score":  0,
+                                     "note":  "延迟好看但传不动，勿选"
+                                 }
+                  },
+    "orderBakPC":  [
+                       "JPN S8",
+                       "JPN S10",
+                       "JPN S1",
+                       "JPN S2",
+                       "JPN S3",
+                       "JPN S4",
+                       "JPN S5",
+                       "JPN S6",
+                       "JPN S7",
+                       "JPN S9"
+                   ],
+    "detailBakPC":  {
+                        "JPN S10":  {
+                                        "country":  "JP",
+                                        "ok":  "1/1",
+                                        "mbps":  5.39,
+                                        "delayMs":  365,
+                                        "jitterMs":  286,
+                                        "score":  107.3,
+                                        "note":  "稳、够快，首选档"
+                                    },
+                        "JPN S8":  {
+                                       "country":  "JP",
+                                       "ok":  "1/1",
+                                       "mbps":  5.57,
+                                       "delayMs":  369,
+                                       "jitterMs":  144,
+                                       "score":  108.7,
+                                       "note":  "稳、够快，首选档"
+                                   },
+                        "JPN S6":  {
+                                       "country":  "JP",
+                                       "ok":  "0/1",
+                                       "mbps":  0,
+                                       "delayMs":  -1,
+                                       "jitterMs":  -1,
+                                       "score":  0,
+                                       "note":  "延迟好看但传不动，勿选"
+                                   },
+                        "JPN S5":  {
+                                       "country":  "JP",
+                                       "ok":  "0/1",
+                                       "mbps":  0,
+                                       "delayMs":  -1,
+                                       "jitterMs":  -1,
+                                       "score":  0,
+                                       "note":  "延迟好看但传不动，勿选"
+                                   },
+                        "JPN S9":  {
+                                       "country":  "JP",
+                                       "ok":  "0/1",
+                                       "mbps":  0,
+                                       "delayMs":  -1,
+                                       "jitterMs":  -1,
+                                       "score":  0,
+                                       "note":  "延迟好看但传不动，勿选"
+                                   },
+                        "JPN S7":  {
+                                       "country":  "JP",
+                                       "ok":  "0/1",
+                                       "mbps":  0,
+                                       "delayMs":  -1,
+                                       "jitterMs":  -1,
+                                       "score":  0,
+                                       "note":  "延迟好看但传不动，勿选"
+                                   },
+                        "JPN S2":  {
+                                       "country":  "JP",
+                                       "ok":  "0/1",
+                                       "mbps":  0,
+                                       "delayMs":  -1,
+                                       "jitterMs":  -1,
+                                       "score":  0,
+                                       "note":  "延迟好看但传不动，勿选"
+                                   },
+                        "JPN S1":  {
+                                       "country":  "JP",
+                                       "ok":  "0/1",
+                                       "mbps":  0,
+                                       "delayMs":  -1,
+                                       "jitterMs":  -1,
+                                       "score":  0,
+                                       "note":  "延迟好看但传不动，勿选"
+                                   },
+                        "JPN S4":  {
+                                       "country":  "JP",
+                                       "ok":  "0/1",
+                                       "mbps":  0,
+                                       "delayMs":  -1,
+                                       "jitterMs":  -1,
+                                       "score":  0,
+                                       "note":  "延迟好看但传不动，勿选"
+                                   },
+                        "JPN S3":  {
+                                       "country":  "JP",
+                                       "ok":  "0/1",
+                                       "mbps":  0,
+                                       "delayMs":  -1,
+                                       "jitterMs":  -1,
+                                       "score":  0,
+                                       "note":  "延迟好看但传不动，勿选"
+                                   }
+                    },
+    "bakNodes":  [
+                     {
+                         "country":  "JP",
+                         "name":  "🇯🇵 日本 | JPN S1",
+                         "lines":  [
+                                       "- name: 🇯🇵 日本 | JPN S1",
+                                       "  type: anytls",
+                                       "  server: 168.110.45.7",
+                                       "  port: 8444",
+                                       "  password: d97d007d55ba3d5ce8184c626c036550",
+                                       "  sni: www.bing.com",
+                                       "  skip-cert-verify: true",
+                                       "  udp: true",
+                                       "  alpn: [h2, http/1.1]"
+                                   ]
+                     },
+                     {
+                         "country":  "JP",
+                         "name":  "🇯🇵 日本 | JPN S2",
+                         "lines":  [
+                                       "- name: 🇯🇵 日本 | JPN S2",
+                                       "  type: anytls",
+                                       "  server: 161.33.185.142",
+                                       "  port: 8444",
+                                       "  password: ac57971f6903eabaf989b22d1b149c50",
+                                       "  sni: www.bing.com",
+                                       "  skip-cert-verify: true",
+                                       "  udp: true",
+                                       "  alpn: [h2, http/1.1]"
+                                   ]
+                     }
+                 ],
+    "fingerprint":  "af7565300cb4ead2cbd19a87528befb85ec89e4caa2e74103f58a0b6c3c481b9",
+    "fingerprintAll":  "dc5422c987b2b714fd861b133a017da046d7dcbb85318ec5c4994342deee1904",
+    "tested":  [
+                   "af7565300cb4ead2cbd19a87528befb85ec89e4caa2e74103f58a0b6c3c481b9",
+                   "dc5422c987b2b714fd861b133a017da046d7dcbb85318ec5c4994342deee1904",
+                   "b341d94dca7deb38314521cd7cad8d22c9475fe787615780336dfe983587733f",
+                   "f9c3b9cf55452e9219932afbdc997208f3e58c08d6e744771c710c7fda9e3e3b",
+                   "288a7926e809f77f6127589140efeb091f6689485b20fc7d2198a0a4c8fb7eac",
+                   "faac06b1391c9e6beae3b3d3a65c9b4e85e3a8035bddd5f2c6873eea079cc94b",
+                   "a3f64713f16d9aa1cfdf4e331ca9616cfe062be70f9da32b76178c6d87db2984",
+                   "254002b8f3a03666841a87c268b7382e75967f90674420c2d9829f3fbc01c72e",
+                   "d4be7c06e6d31b326fd880575f3fb63c8ee739490bffb576825ab38dad32f66c",
+                   "93247fd79e44b0ecd0a708a0edfb09a09c07b6b63596ffd22e007dfc2431c874",
+                   "c0a64028d9152942f37859d9177d9b2f55350b996178680a5babc2a5c9b731ae",
+                   "f78a283c02880f37f1b36ba62f5989c5f7c9582d6f3eff636f0002235a415a6d",
+                   "bf3c203c06b427956d7118080eb4a29d684b166ad78836e75441e56a537c4264",
+                   "b9fc717a79161b8b397ff4b39642fb2396c18c6a75b160aefe73360ed6f30d57",
+                   "1ca0a116a5dd4f50d731f0128b75e73f2597a5329437dcb07a53bf8ac252bf31",
+                   "18849f4e6fa03af36b0c15623605bc4c9b459f1b5b4e2f6f66ab624441dcc83d"
+               ]
+}

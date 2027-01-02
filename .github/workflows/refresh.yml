@@ -1,0 +1,55 @@
+name: refresh-phone-yaml
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-phone-yaml
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成手机订阅
+        shell: pwsh
+        run: ./build.ps1 -SkipPurge
+
+      - name: 提交并推送（amend + force，历史只保留一条）
+        run: |
+          git config user.name "muse-sub-bot"
+          git config user.email "muse-sub-bot@users.noreply.github.com"
+          git add uno.yaml
+          if git diff --cached --quiet; then
+            echo "内容无变化，跳过推送"
+            exit 0
+          fi
+          git commit --amend --reset-author -m "update"
+          git push --force-with-lease
+
+      - name: 推送后刷新 jsDelivr 缓存并校验内容
+        run: |
+          want=$(sha256sum uno.yaml | cut -d' ' -f1)
+          for i in 1 2 3; do
+            out=$(curl -s --max-time 25 "https://purge.jsdelivr.net/gh/e97th/pcfg@main/uno.yaml" || true)
+            echo "purge #$i: $out"
+            if echo "$out" | grep -q '"throttled"[[:space:]]*:[[:space:]]*true'; then
+              echo "purge 被限流，留给下一轮定时任务刷新"
+              exit 0
+            fi
+            sleep 10
+            got=$(curl -sfL --max-time 25 "https://cdn.jsdelivr.net/gh/e97th/pcfg@main/uno.yaml" | sha256sum | cut -d' ' -f1)
+            if [ "$got" = "$want" ]; then
+              echo "jsDelivr 内容已更新（第 $i 次校验通过）"
+              exit 0
+            fi
+            echo "第 $i 次校验：CDN 仍是旧内容"
+          done
+          echo "::warning::jsDelivr 缓存本轮未刷新成功，仓库内容已是最新"
